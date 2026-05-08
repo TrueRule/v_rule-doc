@@ -3,6 +3,7 @@
   * [业务线](line.md)
   * [场景](scene.md)
   * [冠军挑战者](champion.md)
+  * [场景链](chain.md)
   * [用户](user.md)
   * [业务线权限](line_permission.md)
   * [用户操作权限](operate_permission.md)
@@ -13,6 +14,7 @@
     * [HTTP](data_category_http.md)
     * [决策集](data_category_decision.md)
     * [评分卡](data_category_card.md)
+    * [本地表](data_category_local_table.md)
     * [数据源加工](data_category_derive.md)
     * [自定义 HTTP](data_category_custom_http.md)
 * 策略
