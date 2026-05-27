@@ -35,6 +35,7 @@
 * 指标监控
   * [场景监控](scene_monitor.md)
   * [请求可视化](req.md)
+  * [用户画像标签](user_label.md)
   * [流量重放](rerun.md)
   * [自动化测试](autotest.md)
 * [接口文档](api.md)
