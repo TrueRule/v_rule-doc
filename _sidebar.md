@@ -6,6 +6,9 @@
   * [用户](user.md)
   * [业务线权限](line_permission.md)
   * [用户操作权限](operate_permission.md)
+  * [名单管理](list_manage.md)
+  * [处置动作管理](result_action.md)
+  * [AI 密钥管理](ai_key.md)
 * 数据管理
   * [数据源](data_source.md)
   * [数据源分类](data_category.md)
@@ -27,6 +30,9 @@
   * [自定义](custom.md)
   * [动态额度](dynamic_limit.md)
   * [动态账期](dynamic_period.md)
+* 特征与模型
+  * [SQL 特征](feature_sql.md)
+  * [模型平台](model.md)
 * [部署](deploy.md)
 * [DAG](dag.md)
 * 指标监控
@@ -34,5 +40,6 @@
   * [请求可视化](req.md)
   * [流量重放](rerun.md)
   * [自动化测试](autotest.md)
+  * [操作日志](operation_log.md)
 * [接口文档](api.md)
 * [常见问题](question.md)

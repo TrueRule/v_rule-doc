@@ -10,6 +10,8 @@
    - 后台用户管理
    - 业务线权限管理
    - 用户操作管理
+   - 名单管理
+   - 处置动作管理
  - 规则配置
    - 规则
    - 规则集
@@ -23,6 +25,12 @@
    - 自定义
    - 动态额度
    - 动态账期
+ - 特征与模型
+   - SQL 特征
+   - 模型平台
+ - AI 能力
+   - AI 密钥管理
+   - MCP 服务（`Model Context Protocol`）
  - 集成扩展
    - 决策集
    - 评分卡
@@ -46,6 +54,7 @@
    - DAG
    - 用户请求可视化
    - 日/周/月分析报告
+   - 操作日志
  - 附加
    - 专属技术支持
    - 专属模型、特征开发
@@ -54,7 +63,7 @@
 ![struct.png](./images/struct.png)
 
 #### 场景运行流程图
-![scene_running.png](./images/scene_runing.png)
+![scene_running.png](./images/scene_running.png)
 
 #### 名词释义
 1. `Accept/Review/Reject`<br>
