@@ -3,6 +3,7 @@
   * [业务线](line.md)
   * [场景](scene.md)
   * [冠军挑战者](champion.md)
+  * [场景链](chain.md)
   * [用户](user.md)
   * [业务线权限](line_permission.md)
   * [用户操作权限](operate_permission.md)
@@ -16,6 +17,8 @@
     * [HTTP](data_category_http.md)
     * [决策集](data_category_decision.md)
     * [评分卡](data_category_card.md)
+    * [本地表](data_category_local_table.md)
+    * [数据源加工](data_category_derive.md)
     * [自定义 HTTP](data_category_custom_http.md)
 * 策略
   * [规则](rule.md)
@@ -25,19 +28,23 @@
   * [分流器](divide.md)
 * 产品
   * [额度](limit.md)
+  * [动态额度](dynamic_limit.md)
   * [利率](interest.md)
   * [账期](period.md)
-  * [自定义](custom.md)
-  * [动态额度](dynamic_limit.md)
   * [动态账期](dynamic_period.md)
+<<<<<<< HEAD
 * 特征与模型
   * [SQL 特征](feature_sql.md)
   * [模型平台](model.md)
+=======
+  * [自定义](custom.md)
+>>>>>>> 439a7fe6427f2d2107927720d03a2ff9b920b6b8
 * [部署](deploy.md)
 * [DAG](dag.md)
 * 指标监控
   * [场景监控](scene_monitor.md)
   * [请求可视化](req.md)
+  * [用户画像标签](user_label.md)
   * [流量重放](rerun.md)
   * [自动化测试](autotest.md)
   * [操作日志](operation_log.md)

@@ -70,11 +70,25 @@ POST
             "unit": "day",
             "remark": "账期备注"
         }, // 账期产品
+        "dynamicPeriod":
+        {
+            "startPeriod":"82",
+            "endPeriod":"500",
+            "periodStep":"30",
+            "remark":"动态账期备注"
+        }, // 动态账期产品
         "limit":
         {
             "limit": "1500",
             "remark": "额度备注"
         }, // 额度产品
+        "dynamicLimit":
+        {
+            "startLimit":"5",
+            "endLimit":"82",
+            "remark":"动态额度备注",
+            "limitStep":"1"
+        }, // 动态额度产品
         "custom":
         {
         	"a": "1",
